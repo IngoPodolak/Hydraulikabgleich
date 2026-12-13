@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hydraulikabgleich",
+        "description": "Adds the Hydraulikabgleich panel to the sidebar. Rooms, radiators and valves are entered there."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Hydraulikabgleich is already set up."
+    }
+  },
+  "services": {
+    "berechnen": {
+      "name": "Recalculate",
+      "description": "Recalculates the balancing from the saved project and updates the sensors."
+    }
+  }
+}

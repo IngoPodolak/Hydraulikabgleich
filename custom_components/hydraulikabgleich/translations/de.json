@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hydraulikabgleich",
+        "description": "Fügt das Seitenpanel „Hydraulikabgleich“ hinzu. Räume, Heizkörper und Ventile werden dort erfasst."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Hydraulikabgleich ist bereits eingerichtet."
+    }
+  },
+  "services": {
+    "berechnen": {
+      "name": "Neu berechnen",
+      "description": "Berechnet den Abgleich aus dem gespeicherten Projekt neu und aktualisiert die Sensoren."
+    }
+  }
+}

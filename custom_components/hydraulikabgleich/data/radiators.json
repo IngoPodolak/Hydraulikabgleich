@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "note": "Plattenheizkörper: Normleistung in W je Meter Baulänge bei 75/65/20 °C (EN 442), Mittelwerte. Eine Nennleistung vom Typenschild hat Vorrang.",
+  "reference": {"vorlauf": 75, "ruecklauf": 65, "raum": 20},
+  "exponent": 1.3,
+  "source": "https://img.korado.cz/userfiles/file/875/a4d73fbd674eb9634914989824d0141c.pdf",
+  "types": {
+    "10": {"300": 330, "400": 424, "500": 514, "600": 604, "700": 694, "900": 875},
+    "11": {"300": 549, "400": 708, "500": 858, "600": 1002, "700": 1139, "900": 1394},
+    "20": {"500": 838, "600": 978, "700": 1117},
+    "21": {"300": 745, "400": 937, "500": 1117, "600": 1288, "700": 1450, "900": 1754},
+    "22": {"200": 649, "300": 966, "400": 1216, "500": 1452, "600": 1679, "700": 1897, "900": 2313},
+    "33": {"200": 934, "300": 1379, "400": 1738, "500": 2079, "600": 2406, "700": 2723, "900": 3328}
+  },
+  "other_types": [
+    {"id": "roehre", "name": "Röhrenheizkörper"},
+    {"id": "glieder", "name": "Gliederheizkörper (Guss/Stahl)"},
+    {"id": "bad", "name": "Badheizkörper"},
+    {"id": "konvektor", "name": "Konvektor"},
+    {"id": "andere", "name": "Andere"}
+  ]
+}

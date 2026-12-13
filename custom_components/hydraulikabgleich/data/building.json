@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "note": "Richtwerte für U-Werte in W/(m²K) nach Baualtersklasse, unsaniert. Eigene U-Werte je Bauteil haben Vorrang.",
+  "classes": [
+    {"id": "bis1948", "name": "bis 1948", "u": {"aussenwand": 1.4, "fenster": 2.8, "tuer": 3.0, "dach": 1.4, "boden": 1.2, "innenwand": 1.5}, "wb": 0.10},
+    {"id": "1949_1968", "name": "1949–1968", "u": {"aussenwand": 1.4, "fenster": 2.8, "tuer": 3.0, "dach": 1.4, "boden": 1.2, "innenwand": 1.5}, "wb": 0.10},
+    {"id": "1969_1978", "name": "1969–1978", "u": {"aussenwand": 1.0, "fenster": 2.8, "tuer": 3.0, "dach": 0.8, "boden": 1.0, "innenwand": 1.5}, "wb": 0.10},
+    {"id": "1979_1983", "name": "1979–1983", "u": {"aussenwand": 0.8, "fenster": 2.7, "tuer": 2.5, "dach": 0.5, "boden": 0.8, "innenwand": 1.5}, "wb": 0.10},
+    {"id": "1984_1994", "name": "1984–1994", "u": {"aussenwand": 0.6, "fenster": 2.7, "tuer": 2.5, "dach": 0.4, "boden": 0.6, "innenwand": 1.5}, "wb": 0.10},
+    {"id": "1995_2001", "name": "1995–2001", "u": {"aussenwand": 0.5, "fenster": 1.6, "tuer": 2.0, "dach": 0.3, "boden": 0.5, "innenwand": 1.5}, "wb": 0.05},
+    {"id": "2002_2009", "name": "2002–2009", "u": {"aussenwand": 0.35, "fenster": 1.4, "tuer": 1.8, "dach": 0.25, "boden": 0.4, "innenwand": 1.5}, "wb": 0.05},
+    {"id": "2010_2015", "name": "2010–2015", "u": {"aussenwand": 0.28, "fenster": 1.3, "tuer": 1.6, "dach": 0.2, "boden": 0.35, "innenwand": 1.5}, "wb": 0.05},
+    {"id": "ab2016", "name": "ab 2016", "u": {"aussenwand": 0.24, "fenster": 1.0, "tuer": 1.3, "dach": 0.16, "boden": 0.3, "innenwand": 1.5}, "wb": 0.05}
+  ],
+  "element_types": [
+    {"id": "aussenwand", "name": "Außenwand (brutto, inkl. Fenster)"},
+    {"id": "fenster", "name": "Fenster"},
+    {"id": "tuer", "name": "Außentür"},
+    {"id": "dach", "name": "Dach / Decke nach oben"},
+    {"id": "boden", "name": "Boden / Decke nach unten"},
+    {"id": "innenwand", "name": "Innenwand"}
+  ],
+  "adjacent": [
+    {"id": "aussen", "name": "Außenluft", "b": 1.0},
+    {"id": "erdreich", "name": "Erdreich", "b": 0.45},
+    {"id": "keller", "name": "Unbeheizter Keller", "b": 0.5},
+    {"id": "dachboden", "name": "Unbeheizter Dachboden", "b": 0.8},
+    {"id": "unbeheizt", "name": "Unbeheizter Raum", "b": 0.5},
+    {"id": "beheizt", "name": "Beheizter Raum (andere Temperatur)", "b": null}
+  ],
+  "ventilation": [
+    {"id": "fenster", "name": "Fensterlüftung", "n": 0.5},
+    {"id": "undicht", "name": "Altbau, undicht", "n": 0.7},
+    {"id": "kwl", "name": "KWL mit Wärmerückgewinnung", "n": 0.2}
+  ],
+  "floor_covering": [
+    {"id": "fliese", "name": "Fliese / Stein", "f": 1.0},
+    {"id": "laminat", "name": "Laminat / Vinyl", "f": 0.85},
+    {"id": "parkett", "name": "Parkett", "f": 0.75},
+    {"id": "teppich", "name": "Teppich", "f": 0.65}
+  ],
+  "floor_k": {"10": 6.6, "15": 5.9, "20": 5.2, "25": 4.6, "30": 4.0},
+  "floor_q_max": 100
+}
